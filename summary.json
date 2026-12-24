@@ -1,0 +1,73 @@
+{
+  "schema": "samples",
+  "columns_desc": "",
+  "meta_sample": {
+    "pc": 13389,
+    "task": 0,
+    "target": 128
+  },
+  "shard_count": 8,
+  "total_records": 1024,
+  "has_failed_field": false,
+  "failed_total": 0,
+  "seed_total": 0,
+  "unique_seeds": 0,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_1.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_2.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_3.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_4.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_5.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_6.json.gz",
+      "schema": "samples",
+      "records": 128
+    },
+    {
+      "file": "results_7.json.gz",
+      "schema": "samples",
+      "records": 128
+    }
+  ],
+  "numeric_stats": {
+    "L": {
+      "count": 1024,
+      "min": 6.0,
+      "max": 16.0,
+      "mean": 10.5,
+      "std": 3.122498999199199
+    },
+    "q": {
+      "count": 1024,
+      "min": 2.0,
+      "max": 5.0,
+      "mean": 3.5,
+      "std": 1.118033988749895
+    }
+  }
+}
