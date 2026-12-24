@@ -1,7 +1,5 @@
-# Provenance Log
+# Verification Log — PC-13389
 
-- Problem: `PC-13389` (*Von Neumann entanglement velocity in finite-dimensional Haar brickwork circuits*)
-- Shards archived: `8` (`1024` records, `75978` compressed bytes)
-- Solver source archived: `data/solve.py.gz`
-- Verifier: pure Python 3 stdlib `verify.py` via `bash verify.sh` (`3/3` tamper tests rejected)
-- Honesty note: Partial computational audit only; full resolution of `PC-13389` remains open.
+- Revision 1: Replaced parameter-only summary with complete per-shard, per-layer entanglement statistics derived directly from `obs` (`E[S_1(t)/ln q]`, `E[S_1(t)/(t ln q)]`, and 2-layer crossing increment `Delta_2 S_1/(2 ln q)` with SEs), exact `S_Page/ln q` and `S_1gate/ln q` checks, and explicit separation of initial transient, pre-saturation linear window, and Page saturation.
+- Compared directly against accepted upper bounds `#4805` and `#5523` as well as annealed purity lower bound `v_E^(2)/ln q`.
+- Verified `PYTHONDONTWRITEBYTECODE=1 bash verify.sh` byte-identical across 2 runs with `4/4` fail-closed tamper tests rejected.
